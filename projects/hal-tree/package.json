@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@angular/cdk": "^6.4.0",
-    "@angular/common": "^6.1.10",
+    "@angular/common": "^19.2.16",
     "@angular/material": "^6.4.0",
     "@knaydenov/hal": "^2.2.5",
     "zone.js": "^0.9.1"
